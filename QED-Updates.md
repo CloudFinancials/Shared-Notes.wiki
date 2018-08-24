@@ -1,0 +1,1 @@
+latest versions for uploading standing data and transactions
